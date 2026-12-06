@@ -119,7 +119,8 @@ Comparison with the paper:
 ## How to reproduce
 
 ```bash
-cd /data/ecervera/OSRR/IROS/2026/repos/cjunwan__SLIM-init
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/cjunwan__SLIM-init.git
+cd cjunwan__SLIM-init
 DOCKER_BUILDKIT=0 docker build --cpuset-cpus 0-2 -t osrr/cjunwan__slim-init:base -f docker/Dockerfile docker
 docker build --progress=plain -t osrr/cjunwan__slim-init:demo -f docker/Dockerfile.demo .
 docker/demo/fetch_euroc.sh /data/ecervera/replication_scratch/cjunwan__SLIM-init/data V1_01_easy V1_02_medium
